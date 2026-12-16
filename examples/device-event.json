@@ -1,0 +1,11 @@
+{
+  "auth": { "secret": "REPLACE_LOCALLY" },
+  "meta": { "event_action": "update_status", "timestamp": 1767225600 },
+  "data": {
+    "asset_id": "DEMO-001",
+    "staff_email": "demo.user@example.com",
+    "serial_number": "DEMO-SERIAL-001",
+    "device_type": "Laptop",
+    "device_status": "using"
+  }
+}

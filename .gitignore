@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.clasp.json
+*service-account*.json
+*sa-key*.json
+*.pem
+*.key
+coverage/
+.DS_Store
